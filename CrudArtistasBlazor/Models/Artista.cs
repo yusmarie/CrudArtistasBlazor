@@ -21,7 +21,7 @@ public class Artista
     [StringLength(2000)]
     public string? Biografia { get; set; }
 
-    // Para entrevista: MUY práctico guardar URL/ruta de la foto (más fácil que varbinary)
+   
     [StringLength(500)]
     public string? FotoUrl { get; set; }
 }
